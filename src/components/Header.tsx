@@ -72,10 +72,13 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="hidden lg:flex items-center gap-2 text-xs text-slate-500 bg-slate-50 px-4 py-1.5 rounded-full border border-slate-100">
+        <a
+          href="https://www.nexusventuresllc.in/login"
+          className="hidden lg:flex items-center gap-2 text-xs text-slate-500 bg-slate-50 px-4 py-1.5 rounded-full border border-slate-100 hover:text-brand-green hover:border-brand-green/30 transition-colors"
+        >
           <HiOutlineBolt className="text-brand-green" />
-          <span>future-ready</span>
-        </div>
+          <span>Login</span>
+        </a>
 
         {/* Mobile menu button */}
         <button
