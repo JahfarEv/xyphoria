@@ -5,6 +5,7 @@ import Footer from './components/Footer'
 import ScrollToTop from './components/ScrollToTop'
 import HomePage from './pages/HomePage'
 import ServiceDetailPage from './pages/ServiceDetailPage'
+import MembershipBenefitsPage from './pages/MembershipBenefitsPage'
 import NotFoundPage from './pages/NotFoundPage'
 
 export default function App() {
@@ -23,6 +24,10 @@ export default function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/services/:slug" element={<ServiceDetailPage />} />
+            <Route
+              path="/membership-benefits"
+              element={<MembershipBenefitsPage />}
+            />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </AnimatePresence>

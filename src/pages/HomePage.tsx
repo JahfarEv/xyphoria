@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import HeroBanner from '../components/HeroBanner'
 import ServicesGrid from '../components/ServicesGrid'
+import MembershipBenefitsSection from '../components/MembershipBenefitsSection'
 import CTASection from '../components/CTASection'
 import AboutSection from '../components/AboutSection'
 import InitiativesSection from '../components/InitiativesSection'
@@ -17,6 +18,7 @@ export default function HomePage() {
       <HeroBanner />
       <AboutSection />
       <ServicesGrid />
+      <MembershipBenefitsSection />
       <InitiativesSection />
       <MovementSection />
       <CTASection />
